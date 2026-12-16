@@ -9,6 +9,8 @@
 
 **ເກມກາຕູນຮັກ ຮຽນພາສາເກົາຫຼີ (ລາວ / ໄທ) / Korean romance comic game (Lao / Thai):** https://min90dev.github.io/korean-for-lao/comic/ ([comic/README.md](comic/README.md))
 
+**ເກມກາຕູນຮັກ 2: ເວີນທົວໄອດອນ (ລາວ / ໄທ) / Korean romance comic game 2: idol world tour (Lao / Thai):** https://min90dev.github.io/korean-for-lao/comic2/ ([comic2/README.md](comic2/README.md))
+
 ---
 
 ## ພາສາລາວ

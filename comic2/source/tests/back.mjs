@@ -1,0 +1,10 @@
+import { open, sleep, errors, net, b, ROOT } from './lib.mjs';
+const pg = await open(ROOT + '/dist/ssumtour.html');
+await sleep(300);
+const on = () => pg.evaluate(() => [...document.querySelectorAll('.on')].map(e => e.id).join(','));
+await pg.evaluate(() => { __G.setLang('lo'); __G.st = __G.newState('ນ້ອຍ'); __G.goPage('S6_3'); }); await sleep(200);
+const a = await on();
+await pg.evaluate(() => __G.vocab()); await sleep(100); const b1 = await on();
+await pg.click('#lBack'); await sleep(100); const c = await on(); const pid = await pg.evaluate(() => __G.st.page);
+await pg.evaluate(() => __G.titleScreen()); await pg.evaluate(() => __G.album()); await pg.evaluate(() => window.__back()); await sleep(100); const d = await on();
+console.log({ a, b1, c, pid, d, errors, net }); await b.close();
