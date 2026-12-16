@@ -1,0 +1,29 @@
+{
+ "name": "ຂຽນ ແລະ ອອກສຽງ ຮັນກຶນ · Hangul writing for Lao speakers",
+ "short_name": "ຂຽນຮັນກຶນ",
+ "lang": "lo",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f4f6fb",
+ "theme_color": "#2459d8",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

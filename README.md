@@ -5,6 +5,8 @@
 **ເປີດແອັບ / Open the app:** https://min90dev.github.io/korean-for-lao/
 **Android APK:** [download/korean-lao.apk](download/korean-lao.apk)
 
+**ຝຶກຂຽນ ແລະ ອອກສຽງ ຮັນກຶນ / Hangul writing & pronunciation app:** https://min90dev.github.io/korean-for-lao/writing/ ([writing/README.md](writing/README.md))
+
 ---
 
 ## ພາສາລາວ
