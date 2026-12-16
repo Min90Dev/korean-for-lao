@@ -7,6 +7,8 @@
 
 **ຝຶກຂຽນ ແລະ ອອກສຽງ ຮັນກຶນ / Hangul writing & pronunciation app:** https://min90dev.github.io/korean-for-lao/writing/ ([writing/README.md](writing/README.md))
 
+**ເກມກາຕູນຮັກ ຮຽນພາສາເກົາຫຼີ (ລາວ / ໄທ) / Korean romance comic game (Lao / Thai):** https://min90dev.github.io/korean-for-lao/comic/ ([comic/README.md](comic/README.md))
+
 ---
 
 ## ພາສາລາວ

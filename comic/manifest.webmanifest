@@ -1,0 +1,15 @@
+{
+ "name": "ເວົ້າບໍ່ເຂົ້າໃຈ ແຕ່ຫົວໃຈເຂົ້າໃຈ! · พูดไม่รู้เรื่อง แต่ใจรู้เรื่อง!",
+ "short_name": "ກາຕູນຮັກເກົາຫຼີ",
+ "lang": "lo",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#2c1d4f",
+ "theme_color": "#c86bd0",
+ "icons": [
+  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"}
+ ]
+}
