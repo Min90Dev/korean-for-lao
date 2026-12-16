@@ -11,6 +11,8 @@
 
 **ເກມກາຕູນຮັກ 2: ເວີນທົວໄອດອນ (ລາວ / ໄທ) / Korean romance comic game 2: idol world tour (Lao / Thai):** https://min90dev.github.io/korean-for-lao/comic2/ ([comic2/README.md](comic2/README.md))
 
+**ເກມກາຕູນຮັກ 3: ສາວນ້ອຍເວດມົນ (ລາວ / ໄທ) / Korean romance comic game 3: magical girl (Lao / Thai):** https://min90dev.github.io/korean-for-lao/comic3/ ([comic3/README.md](comic3/README.md))
+
 ---
 
 ## ພາສາລາວ
